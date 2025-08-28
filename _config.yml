@@ -13,12 +13,12 @@
 
 theme: jekyll-agency
 
-url    : "" # the base hostname & protocol for your site, e.g. http://example.com
-baseurl: "" # the subpath of your site, e.g. /blog
-
-title      : Your Awesome Website
+url    : ""https://VOICES.,LTD.github.io"
+baseurl: ""
+title      : VOICES.,LTD
 email      : your-email@example.com #this is also the email contact forms will go to
-description: "Site description"
+description: "私たちは国際物流と国内倉庫を組み合わせた一貫サービスを提供し、お客様のビジネスを支える最適な物流プランをご提案します。"
+"
 author     : Your Name
 # logo:     #optional, defaults to site title
   # path: assets\img\clients\creative-market.jpg
